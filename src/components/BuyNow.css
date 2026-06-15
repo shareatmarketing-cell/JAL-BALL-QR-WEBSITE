@@ -1,0 +1,233 @@
+.buy-now {
+  padding: 96px 0;
+  background: linear-gradient(135deg, #0d4018 0%, #1a6b2e 50%, #124d20 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.buy-now__bg-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: -100px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(245, 197, 24, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.buy-now__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.buy-now__product {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buy-now__product-visual {
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4));
+  max-width: 280px;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.buy-now__product-visual:hover {
+  transform: translateY(-8px) rotate(-2deg);
+}
+
+.buy-now__product-visual svg {
+  width: 100%;
+}
+
+.buy-now__content {
+  color: white;
+}
+
+.buy-now__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: white;
+  line-height: 1.2;
+  margin: 16px 0 16px;
+  letter-spacing: -0.5px;
+}
+
+.buy-now__title-accent {
+  color: var(--yellow-gold);
+}
+
+.buy-now__subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 420px;
+}
+
+.buy-now__pricing {
+  margin-bottom: 32px;
+}
+
+.buy-now__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.buy-now__currency {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--yellow-gold);
+}
+
+.buy-now__amount {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: white;
+  line-height: 1;
+}
+
+.buy-now__per {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.buy-now__savings {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.buy-now__savings svg {
+  color: var(--yellow-gold);
+}
+
+.buy-now__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 40px;
+  background: var(--yellow-gold);
+  color: var(--green-dark);
+  font-size: 1.1rem;
+  font-weight: 800;
+  border-radius: 50px;
+  box-shadow: 0 8px 32px rgba(245, 197, 24, 0.45);
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  touch-action: manipulation;
+  min-height: 58px;
+  margin-bottom: 32px;
+  letter-spacing: 0.2px;
+}
+
+.buy-now__cta:hover {
+  background: #ffd220;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(245, 197, 24, 0.55);
+}
+
+.buy-now__cta:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.buy-now__available {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.buy-now__platforms {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.buy-now__platform {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: default;
+  transition: transform 0.15s;
+}
+
+.buy-now__platform:hover {
+  transform: translateY(-2px);
+}
+
+.buy-now__platform-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+
+.buy-now__platform-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.buy-now__platform-name {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .buy-now__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .buy-now__subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buy-now__pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .buy-now__platforms {
+    justify-content: center;
+  }
+
+  .buy-now__product-visual {
+    max-width: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .buy-now {
+    padding: 64px 0;
+  }
+
+  .buy-now__cta {
+    padding: 16px 32px;
+    font-size: 1rem;
+    width: 100%;
+    justify-content: center;
+  }
+}

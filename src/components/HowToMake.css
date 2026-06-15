@@ -1,0 +1,135 @@
+.how-to-make {
+  padding: 96px 0;
+  background: linear-gradient(180deg, white 0%, var(--green-pale) 100%);
+}
+
+.how-to-make__steps {
+  list-style: none;
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  counter-reset: steps;
+}
+
+.how-to-make__step {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.how-to-make__step-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.how-to-make__step-num {
+  width: 56px;
+  height: 56px;
+  background: var(--green-primary);
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 16px rgba(26, 107, 46, 0.35);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.how-to-make__connector {
+  width: 2px;
+  flex: 1;
+  min-height: 40px;
+  background: linear-gradient(180deg, var(--green-primary), rgba(26,107,46,0.2));
+  margin: 8px 0;
+}
+
+.how-to-make__step-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+  border: 1.5px solid var(--gray-200);
+  flex: 1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
+}
+
+.how-to-make__step-card:hover {
+  transform: translateX(6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--green-light);
+}
+
+.how-to-make__step-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--green-pale);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--green-primary);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.how-to-make__step-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.how-to-make__step-card:hover .how-to-make__step-icon {
+  background: var(--green-primary);
+  color: white;
+  transform: scale(1.05) rotate(-4deg);
+}
+
+.how-to-make__step-content {
+  flex: 1;
+}
+
+.how-to-make__step-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.how-to-make__step-desc {
+  font-size: 0.88rem;
+  color: var(--gray-600);
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .how-to-make {
+    padding: 64px 0;
+  }
+
+  .how-to-make__step {
+    gap: 16px;
+  }
+
+  .how-to-make__step-card {
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .how-to-make__step-card:hover {
+    transform: none;
+  }
+}
